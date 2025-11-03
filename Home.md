@@ -1,5 +1,17 @@
 Welcome to the contador-fechamento-caixa-api-core wiki!
 
-**🔗 Documentação Relacionada**
+## 🔗 Documentação Relacionada
 
+Aqui você encontra a documentação completa de Requisitos e planos.
+
+### ⚙️Regras de Negócio
 * [Regras de Negócio da Aplicação](Regras-de-Negócio)
+
+### 🧪Casos de Teste
+* [Casos de Teste RN1](casos-de-teste-rn1)
+
+* [Casos de Teste RN2](casos-de-teste-rn2)
+
+* [Casos de Teste RN3](casos-de-teste-rn3)
+
+
