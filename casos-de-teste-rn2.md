@@ -15,7 +15,7 @@
 #### Pós-Condições
 
 * Retornar 201 Created
-* Mensagem “Usuário cadastrado com sucesso”
+* Mensagem “Quantidade registrada”
 
 ### 🧪 Caso de Teste #2: Validar que se o usuário informar type inválida não consegue realizar o registro das notas e moedas
 
