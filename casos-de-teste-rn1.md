@@ -156,5 +156,3 @@
 * Acesso não-autorizado
 * Retornar 403 Forbidden
 * Mensagem “Token inválido”
-
-### Evidências
