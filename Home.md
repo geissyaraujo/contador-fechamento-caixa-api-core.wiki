@@ -1,5 +1,5 @@
 Welcome to the contador-fechamento-caixa-api-core wiki!
-
+* [Requisitos Funcionais](Requisitos-Funcionais)
 # 📑 Regras de Negócio da Aplicação
 
 ## 1. Acesso (Login e Cadastro)
