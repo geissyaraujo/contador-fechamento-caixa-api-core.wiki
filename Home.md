@@ -22,3 +22,5 @@ Aqui você encontra a documentação completa de Requisitos e planos.
 * [Evidencias Testes RN3](evidencias-de-teste-rn3)
 
 * [Relatório de Testes Automatizados API](relatorio-testes-automatizados-api)
+
+* [Evidencias de Testes K6 - AUTH/REGISTER](auth-register)
