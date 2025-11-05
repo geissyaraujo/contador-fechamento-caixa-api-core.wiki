@@ -20,3 +20,5 @@ Aqui você encontra a documentação completa de Requisitos e planos.
 * [Evidencias Testes RN2](evidencias-de-teste-rn2)
 
 * [Evidencias Testes RN3](evidencias-de-teste-rn3)
+
+* [Relatório de Testes Automatizados API](relatorio-testes-automatizados-api)
