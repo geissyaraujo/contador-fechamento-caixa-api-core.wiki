@@ -29,3 +29,7 @@ _Para descobrir_ se todos os endpoints da API (Auth/register, Auth/login, Cash/d
 
 <img width="1087" height="482" alt="image" src="https://github.com/user-attachments/assets/248e3ec8-9b4e-4860-a77e-65224e136cfa" />
 
+**Perguntas**
+Qual é a regra esperada para a validação do campo login?
+
+Qual o tamanho máximo permitido para o campo login?
