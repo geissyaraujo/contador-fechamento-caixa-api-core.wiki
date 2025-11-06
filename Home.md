@@ -36,3 +36,5 @@ Aqui você encontra a documentação completa de Requisitos e planos.
 * [Evidencias de Testes K6 - review/denomination](review-denomination)
 
 ### 🖼️Relatório de Sessão
+
+* [Relatório de Sessão](relatorio-sessao)
